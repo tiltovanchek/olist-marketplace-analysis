@@ -67,7 +67,7 @@
     "07_product_metrics.sql": "dd2cf6b815184e3de40af03a16b13a112619a32f426ea10962bd166d072d3c6c"
   },
   "code_sha256": {
-    "scripts/build_portfolio.py": "0e8873c62c6f793b6bcf3bd09af0e31cbbc0023d62b30d05d12303631f0f8710",
+    "scripts/build_portfolio.py": "aa5fcb07723fe03f9ba1648dbbaf6fba309952f754550349c3cb864062520742",
     "requirements.txt": "0c73d6d9894a27fbcb52692488534f469a49ed612307f7f9bec94d07e030a05a"
   }
 }
